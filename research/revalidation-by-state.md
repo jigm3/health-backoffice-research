@@ -88,7 +88,7 @@ Cycle = the standing rule. "Wave" = the announced 2026–2028 off-cycle activity
 | **MN** | 5 yr; **high-risk 3 yr** | Revalidate 2026 completed May 31, 2026 (5,583 providers, 61% disenrollment notices). Moratorium on new providers in 12 high-risk services extended Jul 15, 2026 (≥6 months). HSS program terminated Oct 31, 2025. | **CFSS/PCA agencies, EIDBI (autism), ARMHS, ACT, IRTS, peer recovery, ICS, IHS, adult day** | Unannounced site visit (moderate/high). Fingerprint background study for 5%+ owners (high). | MPSE portal (MN–ITS mailbox for letters) | 60-day termination notice with appeal rights | Verified |
 | **OH** | 5 yr; shortened for "higher-risk" at the director's discretion (EO 2026-01D) | **All providers revalidate within 24 months** (bulletin Jul 21, 2026). Moratorium May 14–Nov 14, 2026 on HHAs, non-agency PCAs, home care attendants, PDN, hospice, waiver orgs and individuals. Extension unknown. | Home health, personal care aides, waiver providers (moratorium) | "In some instances" on-site visit; federal risk-based fingerprints | PNM module (Ohio Medicaid Provider Portal) | Terminated; reactivation dated when completed, no retro | Verified |
 | **MI** | 5 yr "or more often if requested" | **Nothing found** (michigan.gov blocked) | Not found | Federal risk-based (search snippet) | CHAMPS | Enrollment closed; must ask PE to reopen | Unverified (search-snippet) |
-| **SC** | 5 yr | **Rapid revalidation of 5,713 providers within 12 months (from Aug 2026)** out of about 76,000 | **ABA, personal care, rehab behavioral health**, HHAs, DME, LIPs | Yes, docs review plus site visits plus fingerprints for the rapid track | SCDHHS revalidation (letter with unique code) | Not stated in bulletin | Verified |
+| **SC** | **1 yr for high-risk; 3 yr for others** (rule effective 2026-06-01; coordinator cross-check) | **Rapid revalidation of 5,713 providers within 12 months (from Aug 2026)** out of about 76,000 | **ABA, personal care, rehab behavioral health**, HHAs, DME, LIPs | Yes, docs review plus site visits plus fingerprints for the rapid track | SCDHHS revalidation (letter with unique code) | Not stated in bulletin | Verified |
 | **MO** | 5 yr | Off-cycle Phase I (deadline Oct 1, 2026: adult day, DME, autism-center clinics, no-NPI). **Phase II deadline Mar 2, 2027: home health, PDN, ABA, hospice, SUD.** | **ABA, home health, PDN, SUD, autism centers** | Not stated on MMAC pages | eMOMED (email notices) | Termination stops all payments; re-enroll; no extensions | Verified |
 | **IN** | 5 yr | Accelerated 2-year revalidation (BT202694, Jun 4, 2026) of high-risk-at-enrollment providers, providers bumped to high, and **all waiver providers (PT 32)** | **HCBS waiver providers** | Waiver providers not previously screened at high are screened at **high** (fingerprints plus site visit) | IHCP Provider Healthcare Portal | Disenrolled; must complete a new enrollment | Verified |
 | **WA** | 5 yr (HCA); DSHS at contract renewal | **All providers off-cycle by Jun 5, 2028**, unless they revalidated Jun 2025–Jun 2026 or are due Jun 2026–Jun 2028 | All | "Depending on risk level": unannounced site visits and background checks | ProviderOne | Terminated (30 days plus 90 days after deactivation notice) | Verified |
@@ -130,6 +130,7 @@ Cycle = the standing rule. "Wave" = the announced 2026–2028 off-cycle activity
   - Filing before the termination date removes the termination.
   - Providers without an NPI cannot revalidate and will be terminated.
   - Do not start until the official notice arrives.
+- **Open question (coordinator cross-check).** A search excerpt of the DOH revalidation page shows ABA, LHCSAs and pharmacy under an "Exceptions to Revalidation" heading. That seems to contradict their Phase 2 high-risk designation. The excerpt was garbled, so a person should read the page directly. One possible meaning is that new enrollment is frozen while revalidation continues.
 - **Portal.** Provider Services Portal (PSP), https://www.emedny.org/PSP/. Paper revalidations ended **May 1, 2026** (search snippet of an eMedNY notice, revalidation_req_-_4-29-26.pdf).
 - **Sources:**
   - https://healthweb-back.health.ny.gov/health_care/medicaid/integrity/provider_revalidation.htm (Verified)
@@ -356,7 +357,9 @@ Cycle = the standing rule. "Wave" = the announced 2026–2028 off-cycle activity
     - **Providers offering personal care services**
   - Letters carry a unique revalidation code; revalidation cannot start without it.
   - Source: https://www.scdhhs.gov/sites/dhhs/files/(2026-08-12)%20Provider%20Reval%20Bulletin%20FINAL.pdf
-- **Cycle:** 5 years (federal default cited in the bulletin).
+- **Cycle (corrected by coordinator cross-check):** SCDHHS's revalidation page (https://www.scdhhs.gov/providers/revalidation) says that from **June 1, 2026**, providers that are high-risk under 42 CFR 455.450 or by state policy **revalidate annually**, and **all other providers every 3 years**. Home health, rehabilitative behavioral health and LIP behavioral health are named high-risk, and the Aug 2026 bulletin adds ABA and personal care to the rapid track.
+  - **Conflicts:** Older 2024 bulletins say 3 years for high-risk. The Provider Administrative and Billing Manual dated 07-01-2026 still says 5 years for all non-DME providers. The revalidation page appears to be current.
+  - **Confidence:** Partial (seen through search excerpts of the official page, not a full read). For the tracker, ABA, personal care/home care and behavioral health are set to 1 year and others to 3 years.
 
 ### Missouri (added)
 
@@ -492,3 +495,10 @@ Cycle = the standing rule. "Wave" = the announced 2026–2028 off-cycle activity
 11. **Not researched (web search budget exhausted):** MA, AZ, TN (TennCare reportedly must revalidate high-risk and no-NPI providers by Jun 30, 2027 per a search summary; unverified), AL, LA, VA, CO, MD.
 12. **Provider counts by segment and state** (LHCSAs, ABA agencies, BH agencies) were not gathered. The ranking's "density" criterion is inferred.
 13. **No new CMS ordering/referring rule** for 2025–2026 was found; this may be a search gap rather than an absence.
+
+
+---
+**Coordinator cross-checks (2026-12-09, separate searches):**
+- **NY:** Law-firm summaries (Ropes & Gray, Manatt, Holland & Knight) confirm a CMS-approved 3/4/5-year risk-tier cycle, ABA and LHCSAs in Phase 2, fingerprints for owners with 5% or more, and a 6-month enrollment moratorium from about late July 2026 to late January 2027. Sources: https://www.ropesgray.com/en/insights/alerts/2026/07/new-york-state-department-of-health-imposes-six-month-medicaid-provider-enrollment-moratorium , https://www.manatt.com/insights/newsletters/client-alert/new-york-medicaid-revalidation-provider-services-portal-and-temporary-enrollment-moratoriums
+- **SC:** The 5,713-provider rapid track is confirmed. The **cycle was corrected** from 5 years to 1 year for high-risk and 3 years for others; see the SC section.
+- **MN:** Confirmed 5,583 reviewed, 2,061 revalidated, 3,411 notified of disenrollment (see validation.md).

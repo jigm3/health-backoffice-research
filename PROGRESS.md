@@ -6,7 +6,7 @@ Running log. Updated after every part so work can resume if interrupted.
 
 | Part | Output | Status |
 |---|---|---|
-| 1. State revalidation map | research/revalidation-by-state.md (+ revalidation-data.json for Part 7) | in progress |
+| 1. State revalidation map | research/revalidation-by-state.md (+ revalidation-data.json for Part 7) | done: 17 states (11 verified, 4 partial, 2 unverified) |
 | 2. Validate weak evidence | research/validation.md | done |
 | 3. Pricing | research/pricing.md | done |
 | 4. Pain quotes | research/pain-quotes.md | done (Reddit fully blocked) |
@@ -33,3 +33,4 @@ Running log. Updated after every part so work can resume if interrupted.
 - 2026-12-09: Part 5 done. The Security Rule update is still only proposed (target 07/2027). The Privacy Rule final rule (published 2026-11-19) is cross-checked; sources give its effective date as 2027-01-18 or 01-19, so the 1-day discrepancy is flagged. hhs.gov blocked automated fetches, so some HHS text comes from search snippets.
 - 2026-12-09: Part 2 done. Evidence ranking: 1 > 3 > 2 > 5 > 4. Cross-checked the CMS 2026-04-23 off-cycle revalidation letters and Minnesota's 61% disenrollment outcome. The web-search quota ran out near the end, so a few vendor checks are listed as open.
 - 2026-12-09: Part 4 done. 88 verbatim quotes, each checked as an exact string against the downloaded page text. Reddit returned 403 on every request and search excluded the domain, so there are no Reddit quotes. regulations.gov was rate-limited, G2 and allnurses were blocked. Loudness ranking: revalidation ≈ underpayment > Medicaid-pending > research sites > MIPS. Caveat: revalidation pain is mostly news coverage of Minnesota.
+- 2026-12-09: Part 1 done. Covers the 10 priority states plus SC, MO, IN, WA, NC, ME and GA. Top 3 to launch: NY, OH, SC. Cross-checks: NY confirmed. The SC cycle was **corrected** from 5 years to 1 year for high-risk and 3 years for others (SCDHHS rule effective 2026-06-01). Not researched because the search quota ran out: MA, AZ, TN, AL, LA, VA, CO.
