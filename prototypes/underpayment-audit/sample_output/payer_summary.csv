@@ -1,0 +1,4 @@
+payer,lines,lines_with_contract_rate,underpaid_lines,underpaid_pct,claims_underpaid,overpaid_lines,denied_lines,no_contract_rate_lines,expected_allowed,actual_allowed,total_shortfall,top_underpaid_codes
+Bluebird Mutual,124,112,16,14.3,15,0,0,12,9895.00,9049.01,845.99,99205 ($337.50); 99212 ($120.00); 99202 ($112.50)
+Acme Health Plan,123,123,29,23.6,26,0,0,0,11975.92,11777.75,195.67,99205 ($60.38); 99204 ($25.50); 97110 ($22.61)
+Cedar Valley Health,52,44,1,2.3,1,0,8,0,4018.10,3981.76,36.34,99215 ($36.34)

@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Underpayment audit</title><style>
+body{font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:#1d2433;margin:0;background:#f6f7f9}
+main{max-width:1080px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:36px 0 10px}
+.sub{color:#5b6475;margin:0 0 24px}
+.banner{background:#fff4d6;border:1px solid #e9cf7d;border-radius:6px;padding:10px 14px;margin-bottom:24px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #dde1e8;border-radius:8px;padding:14px 16px}
+.card .k{font-size:13px;color:#5b6475}.card .v{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;background:#fff;border:1px solid #dde1e8;font-size:14px}
+th,td{padding:7px 10px;border-bottom:1px solid #eceef2;text-align:left}
+th{background:#f0f2f5;font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;background:#c2410c;border-radius:4px;min-width:2px}
+.tag{font-size:12px;padding:1px 6px;border-radius:4px;background:#eceef2}
+.tag.UNDERPAID{background:#fde2d3;color:#9a3412}.tag.DENIED{background:#e5e7eb}
+.note{color:#5b6475;font-size:13px}
+</style></head><body><main>
+<h1>Underpayment audit</h1>
+<p class='sub'>Generated 2026-12-09 20:52 · payments: payments.835 · rates: contract_rates.csv</p>
+<div class='banner'>Prototype output. Shortfall = contracted allowed amount (lesser of billed charge and rate × units) minus the payer's allowed amount. Part of any recovery may be owed by the patient (coinsurance), not the payer. Verify each finding against the actual contract before appealing.</div>
+<div class='cards'><div class='card'><div class='k'>Total shortfall vs. contract</div><div class='v'>$1,078.00</div></div><div class='card'><div class='k'>Underpaid lines</div><div class='v'>46 of 299</div></div><div class='card'><div class='k'>Claims with an underpayment</div><div class='v'>42 of 160</div></div><div class='card'><div class='k'>Denied / no contract rate</div><div class='v'>8 / 12</div></div><div class='card'><div class='k'>Fee at 25% contingency (if fully recovered)</div><div class='v'>$269.50</div></div></div>
+<h2>By payer</h2><table><thead><tr><th>Payer</th><th class='n'>Lines w/ rate</th><th class='n'>Underpaid lines</th><th class='n'>% underpaid</th><th class='n'>Shortfall</th><th style='width:22%'></th><th>Top codes by shortfall</th></tr></thead><tbody>
+<tr><td>Bluebird Mutual</td><td class='n'>112</td><td class='n'>16</td><td class='n'>14.3%</td><td class='n'>$845.99</td><td><div class='bar' style='width:100.0%'></div></td><td>99205 ($337.50), 99212 ($120.00), 99202 ($112.50)</td></tr>
+<tr><td>Acme Health Plan</td><td class='n'>123</td><td class='n'>29</td><td class='n'>23.6%</td><td class='n'>$195.67</td><td><div class='bar' style='width:23.1%'></div></td><td>99205 ($60.38), 99204 ($25.50), 97110 ($22.61)</td></tr>
+<tr><td>Cedar Valley Health</td><td class='n'>44</td><td class='n'>1</td><td class='n'>2.3%</td><td class='n'>$36.34</td><td><div class='bar' style='width:4.3%'></div></td><td>99215 ($36.34)</td></tr>
+</tbody></table>
+<h2>Top 25 underpaid claims</h2>
+<table><thead><tr><th>Claim</th><th>Payer</th><th>Service date</th><th class='n'>Lines underpaid</th><th class='n'>Expected allowed</th><th class='n'>Actual allowed</th><th class='n'>Shortfall</th></tr></thead><tbody>
+<tr><td>SYN-00013</td><td>Bluebird Mutual</td><td>2026-01-03</td><td class='n'>1 / 1</td><td class='n'>$225.00</td><td class='n'>$112.50</td><td class='n'>$112.50</td></tr>
+<tr><td>SYN-00142</td><td>Bluebird Mutual</td><td>2026-03-26</td><td class='n'>1 / 2</td><td class='n'>$245.00</td><td class='n'>$132.50</td><td class='n'>$112.50</td></tr>
+<tr><td>SYN-00153</td><td>Bluebird Mutual</td><td>2026-01-22</td><td class='n'>1 / 1</td><td class='n'>$225.00</td><td class='n'>$112.50</td><td class='n'>$112.50</td></tr>
+<tr><td>SYN-00088</td><td>Bluebird Mutual</td><td>2025-12-10</td><td class='n'>1 / 1</td><td class='n'>$190.00</td><td class='n'>$95.00</td><td class='n'>$95.00</td></tr>
+<tr><td>SYN-00101</td><td>Bluebird Mutual</td><td>2026-04-04</td><td class='n'>1 / 3</td><td class='n'>$193.00</td><td class='n'>$108.00</td><td class='n'>$85.00</td></tr>
+<tr><td>SYN-00009</td><td>Bluebird Mutual</td><td>2026-01-27</td><td class='n'>1 / 1</td><td class='n'>$115.00</td><td class='n'>$57.50</td><td class='n'>$57.50</td></tr>
+<tr><td>SYN-00092</td><td>Bluebird Mutual</td><td>2026-04-20</td><td class='n'>2 / 3</td><td class='n'>$205.00</td><td class='n'>$162.25</td><td class='n'>$42.75</td></tr>
+<tr><td>SYN-00093</td><td>Acme Health Plan</td><td>2026-02-06</td><td class='n'>1 / 2</td><td class='n'>$256.30</td><td class='n'>$218.02</td><td class='n'>$37.88</td></tr>
+<tr><td>SYN-00011</td><td>Bluebird Mutual</td><td>2026-03-06</td><td class='n'>1 / 2</td><td class='n'>$93.00</td><td class='n'>$55.50</td><td class='n'>$37.50</td></tr>
+<tr><td>SYN-00024</td><td>Bluebird Mutual</td><td>2026-02-18</td><td class='n'>1 / 1</td><td class='n'>$75.00</td><td class='n'>$37.50</td><td class='n'>$37.50</td></tr>
+<tr><td>SYN-00074</td><td>Bluebird Mutual</td><td>2026-04-10</td><td class='n'>1 / 2</td><td class='n'>$83.00</td><td class='n'>$45.50</td><td class='n'>$37.50</td></tr>
+<tr><td>SYN-00107</td><td>Cedar Valley Health</td><td>2025-12-27</td><td class='n'>1 / 1</td><td class='n'>$218.50</td><td class='n'>$182.16</td><td class='n'>$36.34</td></tr>
+<tr><td>SYN-00001</td><td>Bluebird Mutual</td><td>2025-11-07</td><td class='n'>1 / 1</td><td class='n'>$60.00</td><td class='n'>$30.00</td><td class='n'>$30.00</td></tr>
+<tr><td>SYN-00044</td><td>Bluebird Mutual</td><td>2025-12-12</td><td class='n'>1 / 1</td><td class='n'>$60.00</td><td class='n'>$30.00</td><td class='n'>$30.00</td></tr>
+<tr><td>SYN-00049</td><td>Bluebird Mutual</td><td>2026-01-30</td><td class='n'>1 / 3</td><td class='n'>$78.00</td><td class='n'>$48.00</td><td class='n'>$30.00</td></tr>
+<tr><td>SYN-00004</td><td>Bluebird Mutual</td><td>2026-04-10</td><td class='n'>1 / 2</td><td class='n'>$240.00</td><td class='n'>$224.32</td><td class='n'>$15.68</td></tr>
+<tr><td>SYN-00055</td><td>Acme Health Plan</td><td>2026-03-31</td><td class='n'>2 / 3</td><td class='n'>$262.90</td><td class='n'>$250.95</td><td class='n'>$11.55</td></tr>
+<tr><td>SYN-00057</td><td>Acme Health Plan</td><td>2026-01-07</td><td class='n'>1 / 2</td><td class='n'>$253.00</td><td class='n'>$241.75</td><td class='n'>$11.25</td></tr>
+<tr><td>SYN-00114</td><td>Acme Health Plan</td><td>2026-04-15</td><td class='n'>1 / 1</td><td class='n'>$247.50</td><td class='n'>$236.25</td><td class='n'>$11.25</td></tr>
+<tr><td>SYN-00081</td><td>Acme Health Plan</td><td>2026-02-25</td><td class='n'>1 / 2</td><td class='n'>$135.30</td><td class='n'>$124.12</td><td class='n'>$10.78</td></tr>
+<tr><td>SYN-00069</td><td>Bluebird Mutual</td><td>2026-04-30</td><td class='n'>1 / 3</td><td class='n'>$268.00</td><td class='n'>$257.94</td><td class='n'>$10.06</td></tr>
+<tr><td>SYN-00056</td><td>Acme Health Plan</td><td>2026-04-26</td><td class='n'>1 / 1</td><td class='n'>$209.00</td><td class='n'>$199.50</td><td class='n'>$9.50</td></tr>
+<tr><td>SYN-00119</td><td>Acme Health Plan</td><td>2026-01-06</td><td class='n'>1 / 3</td><td class='n'>$250.80</td><td class='n'>$241.30</td><td class='n'>$9.50</td></tr>
+<tr><td>SYN-00053</td><td>Acme Health Plan</td><td>2026-01-14</td><td class='n'>1 / 2</td><td class='n'>$195.80</td><td class='n'>$186.90</td><td class='n'>$8.50</td></tr>
+<tr><td>SYN-00066</td><td>Acme Health Plan</td><td>2026-04-19</td><td class='n'>1 / 1</td><td class='n'>$187.00</td><td class='n'>$178.50</td><td class='n'>$8.50</td></tr>
+</tbody></table>
+<h2>Line status counts</h2><table><tbody>
+<tr><td><span class='tag UNDERPAID'>UNDERPAID</span> Paid below contract</td><td class='n'>46</td></tr>
+<tr><td><span class='tag OK'>OK</span> Paid at contract (within tolerance)</td><td class='n'>233</td></tr>
+<tr><td><span class='tag OVERPAID'>OVERPAID</span> Paid above contract</td><td class='n'>0</td></tr>
+<tr><td><span class='tag DENIED'>DENIED</span> Denied / zero allowed (appeal workflow)</td><td class='n'>8</td></tr>
+<tr><td><span class='tag NO_CONTRACT_RATE'>NO_CONTRACT_RATE</span> No contract rate on file for payer + code</td><td class='n'>12</td></tr>
+</tbody></table>
+<p class='note'>Full line-level detail: line_findings.csv · claim_summary.csv · payer_summary.csv</p></main></body></html>

@@ -1,0 +1,60 @@
+payer,cpt_code,modifier,contracted_rate,effective_start,effective_end
+Acme Health Plan,99202,,78.75,2025-01-01,2025-12-31
+Acme Health Plan,99202,,82.50,2026-01-01,
+Acme Health Plan,99203,,120.75,2025-01-01,2025-12-31
+Acme Health Plan,99203,,126.50,2026-01-01,
+Acme Health Plan,99204,,178.50,2025-01-01,2025-12-31
+Acme Health Plan,99204,,187.00,2026-01-01,
+Acme Health Plan,99205,,236.25,2025-01-01,2025-12-31
+Acme Health Plan,99205,,247.50,2026-01-01,
+Acme Health Plan,99212,,63.00,2025-01-01,2025-12-31
+Acme Health Plan,99212,,66.00,2026-01-01,
+Acme Health Plan,99213,,99.75,2025-01-01,2025-12-31
+Acme Health Plan,99213,,104.50,2026-01-01,
+Acme Health Plan,99214,,141.75,2025-01-01,2025-12-31
+Acme Health Plan,99214,,148.50,2026-01-01,
+Acme Health Plan,99215,,199.50,2025-01-01,2025-12-31
+Acme Health Plan,99215,,209.00,2026-01-01,
+Acme Health Plan,99395,,147.00,2025-01-01,2025-12-31
+Acme Health Plan,99395,,154.00,2026-01-01,
+Acme Health Plan,36415,,8.40,2025-01-01,2025-12-31
+Acme Health Plan,36415,,8.80,2026-01-01,
+Acme Health Plan,81002,,5.25,2025-01-01,2025-12-31
+Acme Health Plan,81002,,5.50,2026-01-01,
+Acme Health Plan,87880,,18.90,2025-01-01,2025-12-31
+Acme Health Plan,87880,,19.80,2026-01-01,
+Acme Health Plan,93000,,21.00,2025-01-01,2025-12-31
+Acme Health Plan,93000,,22.00,2026-01-01,
+Acme Health Plan,90837,,152.25,2025-01-01,2025-12-31
+Acme Health Plan,90837,,159.50,2026-01-01,
+Acme Health Plan,97110,,33.60,2025-01-01,2025-12-31
+Acme Health Plan,97110,,35.20,2026-01-01,
+Bluebird Mutual,99202,,75.00,2025-01-01,
+Bluebird Mutual,99203,,115.00,2025-01-01,
+Bluebird Mutual,99204,,170.00,2025-01-01,
+Bluebird Mutual,99205,,225.00,2025-01-01,
+Bluebird Mutual,99212,,60.00,2025-01-01,
+Bluebird Mutual,99213,,95.00,2025-01-01,
+Bluebird Mutual,99214,,135.00,2025-01-01,
+Bluebird Mutual,99215,,190.00,2025-01-01,
+Bluebird Mutual,99395,,140.00,2025-01-01,
+Bluebird Mutual,36415,,8.00,2025-01-01,
+Bluebird Mutual,81002,,5.00,2025-01-01,
+Bluebird Mutual,87880,,18.00,2025-01-01,
+Bluebird Mutual,93000,,20.00,2025-01-01,
+Bluebird Mutual,90837,,145.00,2025-01-01,
+Cedar Valley Health,99202,,86.25,2025-01-01,
+Cedar Valley Health,99203,,132.25,2025-01-01,
+Cedar Valley Health,99204,,195.50,2025-01-01,
+Cedar Valley Health,99205,,258.75,2025-01-01,
+Cedar Valley Health,99212,,69.00,2025-01-01,
+Cedar Valley Health,99213,,109.25,2025-01-01,
+Cedar Valley Health,99214,,155.25,2025-01-01,
+Cedar Valley Health,99215,,218.50,2025-01-01,
+Cedar Valley Health,99395,,161.00,2025-01-01,
+Cedar Valley Health,36415,,9.20,2025-01-01,
+Cedar Valley Health,81002,,5.75,2025-01-01,
+Cedar Valley Health,87880,,20.70,2025-01-01,
+Cedar Valley Health,93000,,23.00,2025-01-01,
+Cedar Valley Health,90837,,166.75,2025-01-01,
+Cedar Valley Health,97110,,36.80,2025-01-01,

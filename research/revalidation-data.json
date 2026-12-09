@@ -1,0 +1,804 @@
+{
+  "generated": "2026-12-09",
+  "disclaimer": "Research summary compiled 2026-12-09 from public state Medicaid, fiscal-agent and federal sources plus some secondary sources (law firms, trade associations, news). Not legal advice. Rules and 2026-2028 off-cycle revalidation schedules are changing quickly after CMS's April 23, 2026 letters; always confirm against the provider's own revalidation notice and the state agency. null = not found/unknown. cycle_years for provider types is the standing cycle where known; 5 = federal default (42 CFR 455.414) when no state rule was found. See research/revalidation-by-state.md for confidence notes per fact.",
+  "federal_default": {
+    "cycle_years": 5,
+    "source": "https://www.law.cornell.edu/cfr/text/42/455.414"
+  },
+  "states": {
+    "NY": {
+      "name": "New York",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 3,
+          "risk_level": "high",
+          "notes": "LHCSAs newly designated high-risk; Phase 2 notices beginning Winter 2026. 1915(c) HCBS waiver providers also newly high-risk. 6-month moratorium on new LHCSA enrollment/reinstatement/CHOW from ~Jul 27, 2026 (revalidation unaffected)."
+        },
+        "autism_aba": {
+          "cycle_years": 3,
+          "risk_level": "high",
+          "notes": "ABA newly designated high-risk; Phase 2 (Winter 2026). 6-month moratorium on new ABA enrollment/reinstatement/CHOW from ~Jul 27, 2026."
+        },
+        "behavioral_health": {
+          "cycle_years": null,
+          "risk_level": "unknown",
+          "notes": "Not named in NY phase list; cycle depends on assigned tier (high 3 / moderate 4 / limited 5). Tier communicated with revalidation notice."
+        },
+        "other": {
+          "cycle_years": 3,
+          "risk_level": "high",
+          "notes": "DME is Phase 1 high-risk. Non-NPI atypical providers in Phase 3 (early 2027). Remaining moderate (4 yr) and limited (5 yr) providers through Jun 2028."
+        }
+      },
+      "notice_days_before": 123,
+      "portal": {
+        "name": "Provider Services Portal (PSP)",
+        "url": "https://www.emedny.org/PSP/"
+      },
+      "documents_required": [
+        "NPI (mandatory; no NPI = termination)",
+        "NY.gov Business Account and PSP PIN to link existing enrollment (secondary source)",
+        "Identity and credential verification",
+        "Practice location and contact confirmation",
+        "Ownership disclosures; fingerprints for all 5%+ owners if high-risk",
+        "E-signature by practitioner, owner, or disclosed authorized representative (secondary source)"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "Enrollment terminated 123 days after initial notice (reminder day 60, termination notice day 90 effective day 123); filing before termination date removes it. During the moratorium, ABA/LHCSA reinstatement applications are not processed.",
+      "wave_2027": "2-year plan Jul 2026-Jun 2028 (>240,000 providers). Phase 2 (Winter 2026): ABA, 1915(c) HCBS, LHCSAs. Phase 3 (early 2027): non-NPI atypical providers. Moratorium on new ABA/LHCSA/DME/lab/pharmacy/MLTC enrollment likely up for extension ~Jan 2027 (inferred).",
+      "sources": [
+        "https://healthweb-back.health.ny.gov/health_care/medicaid/integrity/provider_revalidation.htm",
+        "https://healthweb-back.health.ny.gov/press/releases/2026/2026-08-04_revalidation_process.htm",
+        "https://www.manatt.com/insights/newsletters/client-alert/new-york-medicaid-revalidation-provider-services-portal-and-temporary-enrollment-moratoriums"
+      ],
+      "confidence": "verified"
+    },
+    "NJ": {
+      "name": "New Jersey",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "NJ MAAC deck cites home health as an example of 'high risk'; personal care agencies not specifically addressed."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "No NJ-specific designation found; federal default assumed."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "No NJ-specific designation found; federal default assumed."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "2-year strategy: high-risk types not revalidated in 12 months first, then tiered prioritization of all types."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "NJMMIS Provider Enrollment (Gainwell Revalidation Unit; email/fax/mail package)",
+        "url": "https://www.njmmis.com/providerEnrollment.aspx"
+      },
+      "documents_required": [
+        "Revalidation Cover Page (mandatory)",
+        "Complete provider enrollment application package for practice type",
+        "Required credentials and signatures (e-signature accepted)",
+        "Group: information for all active members",
+        "Application fee or proof paid to Medicare/state Medicaid within 5 years (specific entities)"
+      ],
+      "site_visit": "unknown",
+      "fingerprinting": "unknown",
+      "application_fee": "Required for specific entities unless proof of fee paid to Medicare or a state Medicaid program in past 5 years.",
+      "consequence_of_missing": "Claims may be pended and/or denied.",
+      "wave_2027": "2-year strategy submitted early June 2026; DMAHS began implementation pending CMS response. No public schedule found.",
+      "sources": [
+        "https://www.njmmis.com/providerEnrollment.aspx",
+        "https://www.dbp.com/content/dam/provider/dental/medicaid/NJ_Revalidation-instructions-Gainwell.pdf",
+        "https://nj.gov/humanservices/dmahs/documents/boards/maac/MAAC_Meeting_Presentation_7-22-26.pdf"
+      ],
+      "confidence": "partial"
+    },
+    "PA": {
+      "name": "Pennsylvania",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "High risk in PA is criteria-based (sanctions/overpayments). Trade association (RCPA, secondary) says PT 59 Attendant Care falls in the high-risk framework; not in bulletin text."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not named in MAB 99-26-06; federal default assumed."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not named in MAB 99-26-06; federal default assumed."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "high",
+          "notes": "High-risk providers (CAF payment suspension, exclusion within 10 yrs, overpayment >$1,500 >30 days old, post-moratorium enrollees, human milk banks, DPP) must revalidate by Dec 31, 2026, then Dec 2028, then 5-year cycle."
+        }
+      },
+      "notice_days_before": 90,
+      "portal": {
+        "name": "PROMISe",
+        "url": "https://www.pa.gov/agencies/dhs/resources/for-providers/provider-enrollment-information/provider-enrollment-documents"
+      },
+      "documents_required": [
+        "Revalidation enrollment application per service location (submit >=60 days before due date)",
+        "Ownership disclosures, licensure (secondary source list)"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "High-risk service location closed in PROMISe.",
+      "wave_2027": "High-risk off-cycle deadline Dec 31, 2026 (MAB 99-26-06); next high-risk revalidation Dec 2028.",
+      "sources": [
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-omap/mab2026082101.pdf",
+        "https://www.paproviders.org/icymi-pa-medicaid-revalidation-initiative-and-implications-for-personal-assistance-hcbs-providers",
+        "https://www.paproviders.org/dhs-publishes-bulletin-on-off-cycle-revalidation-of-high-risk-providers"
+      ],
+      "confidence": "verified"
+    },
+    "CA": {
+      "name": "California",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "moderate",
+          "notes": "Home health agencies (CDPH-screened moderate/high) targeted in Phase 2 (Jan 2027-Jun 2028); proposed HHA licensing moratorium. IHSS individual providers not addressed (inferred: county-administered)."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "ABA not named in DHCS plan; largely via managed care plans/regional centers (inferred)."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Drug Medi-Cal (SUD treatment) providers named as elevated-risk in Phase 1 and 2; specialty mental health not named."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "high",
+          "notes": "Elevated-risk: DME, clinical labs, transportation (incl. non-NPI), pharmacies, DPP, hospice, SNFs. Ownership/location changes must be reported within 35 days and trigger off-cycle revalidation."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "PAVE (Provider Application and Validation for Enrollment)",
+        "url": "https://pave.dhcs.ca.gov"
+      },
+      "documents_required": [
+        "Response to continued-enrollment notice within 35 days (revalidate or withdraw)",
+        "Complete revalidation application within 70 days of instructions",
+        "Disclosure statements and provider agreement",
+        "Established Place of Business verification"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "Automatic termination and deactivation (no response in 35 days, or no complete application in 70 days); appeal under W&I Code 14043.65.",
+      "wave_2027": "Phase 2 (Jan 2027-Jun 2028): off-cycle revalidation of HHAs, hospices, SNFs, DME, Drug Medi-Cal, labs, transportation, pharmacies and non-NPI providers.",
+      "sources": [
+        "https://www.dhcs.ca.gov/wp-content/uploads/2026/06/CA-Provider-Revalidation-Plan-for-CMS-6.5.2026.pdf",
+        "https://www.kff.org/medicaid/what-to-know-about-recent-federal-actions-involving-state-medicaid-program-integrity/"
+      ],
+      "confidence": "verified"
+    },
+    "TX": {
+      "name": "Texas",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "No Texas list of high-risk types found; 'certain providers may be required to revalidate more often based on risk.'"
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "No Texas designation found; federal default assumed."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "No Texas designation found; federal default assumed."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Off-cycle notices to be sent by HHSC/TMHP under the strategy submitted Jun 5, 2026."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "PEMS (Provider Enrollment and Management System, TMHP)",
+        "url": "https://hhs.texas.gov/node/2232"
+      },
+      "documents_required": [
+        "Electronic revalidation application in PEMS (submit >=120 days before end of enrollment period)",
+        "Fingerprints for 5%+ owners if high-risk (search-snippet source)"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "Disenrolled and ineligible for payment; must submit a re-enrollment application. Blanket retroactive enrollment ended for applications after Nov 30, 2025 (secondary). Extensions in 2026 only for in-flight applications filed before due date (secondary).",
+      "wave_2027": "Off-cycle revalidation under Texas's 2-year strategy (submitted Jun 5, 2026); affected providers to be notified by HHSC or TMHP. Exact dates unverified.",
+      "sources": [
+        "https://hhs.texas.gov/node/2232",
+        "https://www.bcbstx.com/provider/medicaid/education-and-reference/news/2026/02-06-2026-revalidation-application-required-receive-second-third-extension",
+        "https://www.hhs.texas.gov/es/node/233696"
+      ],
+      "confidence": "partial"
+    },
+    "FL": {
+      "name": "Florida",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": null,
+          "risk_level": "moderate",
+          "notes": "Revalidating home health agencies = moderate (site visit at every renewal); newly enrolling HHAs = high. Personal care providers revalidating without allegations = limited. Renewal cycle is 3 yrs if enrolled as institutional, 5 yrs if non-institutional; HHA classification not confirmed."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "limited",
+          "notes": "New behavior analysis practitioners (lead analysts and groups) = high; revalidating with no fraud/abuse/overpayment allegations = limited; RBTs/BCaBAs = limited. FL ABA spending crackdown and ABA Task Force (Oct 2026)."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "moderate",
+          "notes": "Community behavioral health services = moderate; new MH targeted case management = high; revalidating MH-TCM = limited."
+        },
+        "other": {
+          "cycle_years": 3,
+          "risk_level": "moderate",
+          "notes": "Institutional, DME, Medicare crossover-only, ORPs and out-of-state providers renew every 3 years. Revalidating DMEPOS/hospice/SNF = moderate."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "Florida Medicaid provider enrollment (FX / Florida Medicaid Web Portal)",
+        "url": "https://ahca.myflorida.com/content/download/28712/file/Provider%20Enrollment%20Policy.pdf"
+      },
+      "documents_required": [
+        "Renewal application before agreement expiration date",
+        "Fingerprints for ALL persons disclosed in the application via Care Provider Background Screening Clearinghouse (nonprofit exemption form available)",
+        "Ownership/managing employee disclosures",
+        "Documentation validating application at site visit (moderate/high)",
+        "Surety bond for some moderate/high providers"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "yes",
+      "application_fee": null,
+      "consequence_of_missing": "Ineligible for payment under fee-for-service and from Medicaid managed care plans after the renewal date; disenrollment for non-response to statewide revalidation (secondary).",
+      "wave_2027": "Statewide revalidation of all active providers announced Jun 12, 2026 (over 12-24 months per AHCA, secondary). Moratoria on DME (ended Sep 19, 2026) and adult day care.",
+      "sources": [
+        "https://ahca.myflorida.com/content/download/28712/file/Provider%20Enrollment%20Policy.pdf",
+        "https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-medicaid-integrity-initiative-crack-down-fraud",
+        "https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-results-floridas-medicaid-integrity-initiative",
+        "https://www.mysuncoast.com/2026/06/12/florida-increase-scrutiny-medicaid-providers-over-next-two-years/?outputType=amp"
+      ],
+      "confidence": "verified"
+    },
+    "IL": {
+      "name": "Illinois",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Risk level assigned by provider type in IMPACT; specific list not retrieved."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not found; federal default assumed."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not found; federal default assumed."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "high",
+          "notes": "DMEPOS = high (accreditation + onsite visit before approval or revalidation). 'Certain providers' to revalidate within an upcoming two-year cycle per April 2026 CMS guidance."
+        }
+      },
+      "notice_days_before": 90,
+      "portal": {
+        "name": "IMPACT",
+        "url": "https://hfs.illinois.gov/impact/providerrevalidation.html"
+      },
+      "documents_required": [
+        "Revalidation in IMPACT per service location after email notice",
+        "Current licenses and certifications",
+        "NPPES taxonomy matching billed services",
+        "Additional documents via IMPACT Document Upload (PDF) for high-risk",
+        "Fingerprints (high-risk)"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "Disenrolled at end of cycle; break in enrollment affects payment; reactivation cannot be retroactive.",
+      "wave_2027": "Certain providers must revalidate within an upcoming two-year cycle (per April 2026 CMS guidance); types/dates not published.",
+      "sources": [
+        "https://hfs.illinois.gov/impact/providerrevalidation.html",
+        "https://hfs.illinois.gov/impact/revalidationfaqs.html",
+        "https://hfs.illinois.gov/impact/requirementsforhighriskproviders.html"
+      ],
+      "confidence": "verified"
+    },
+    "MN": {
+      "name": "Minnesota",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 3,
+          "risk_level": "high",
+          "notes": "CFSS / PCA agencies, Individualized Home Supports, Integrated Community Supports, adult day, night supervision, adult companion are high-risk services (Revalidate 2026). New enrollment paused in 12 high-risk services (extended Jul 15, 2026 for >=6 months)."
+        },
+        "autism_aba": {
+          "cycle_years": 3,
+          "risk_level": "high",
+          "notes": "EIDBI (autism) high-risk since Jun 1, 2025; moratorium on new EIDBI providers from Nov 1, 2025 (search snippet)."
+        },
+        "behavioral_health": {
+          "cycle_years": 3,
+          "risk_level": "high",
+          "notes": "ARMHS, ACT, IRTS and recovery peer support are high-risk services in Revalidate 2026."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "NEMT and recuperative care also high-risk (3 yr). Housing Stabilization Services terminated Oct 31, 2025."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "MPSE (Minnesota Provider Screening and Enrollment) portal; letters in MN-ITS mailbox",
+        "url": "https://www.dhs.state.mn.us/dhs16_160862"
+      },
+      "documents_required": [
+        "Ownership disclosures, business location and contact information",
+        "Current licenses, insurance and training",
+        "Evidence of required number of qualified staff",
+        "Fingerprint-based background study for 5%+ owners ($44 study fee + fingerprint fee)",
+        "Application fee or proof of payment to Medicare/another state"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": "$750 per practice location (2026) for institutional providers.",
+      "consequence_of_missing": "30 days to submit; 30-day request for more information; then 60-day notice of termination with appeal rights. Revalidate 2026: 3,411 of 5,583 got disenrollment notices.",
+      "wave_2027": "Revalidate 2026 completed May 31, 2026. New-provider pause in 12 high-risk services extended Jul 15, 2026 for at least 6 months (end ~Jan 2027, inferred). Next 3-year cycle notices for survivors could start ~late 2027 (inferred).",
+      "sources": [
+        "https://www.dhs.state.mn.us/dhs16_160862",
+        "https://mn.gov/dhs/assets/one-pager-mn-revalidate-2026_tcm1053-751966.pdf",
+        "https://content.govdelivery.com/attachments/MNDHS/2026/02/05/file_attachments/3545972/Minnesota%20Revalidate%202026_Providers-FINAL.pdf",
+        "https://content.govdelivery.com/accounts/MNDHS/bulletins/42084d2",
+        "https://ccf.georgetown.edu/2026/07/08/revalidation-of-high-risk-medicaid-providers-early-lessons-from-minnesota/"
+      ],
+      "confidence": "verified"
+    },
+    "OH": {
+      "name": "Ohio",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": null,
+          "risk_level": "unknown",
+          "notes": "All providers must revalidate within 24 months (Jul 2026 bulletin). Moratorium May 14-Nov 14, 2026 on HHAs (PT 16, 60), non-agency personal care aides (25), home care attendants (26), PDN (38), waivered services org/individual (45, 55); extension status unknown. EO 2026-01D allows shorter cycles for higher-risk."
+        },
+        "autism_aba": {
+          "cycle_years": null,
+          "risk_level": "unknown",
+          "notes": "Covered by 24-month all-provider revalidation; no specific designation found."
+        },
+        "behavioral_health": {
+          "cycle_years": null,
+          "risk_level": "unknown",
+          "notes": "Covered by 24-month all-provider revalidation; no specific designation found."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Standard 5-year cycle; director may shorten for 'higher-risk' providers (undefined in EO/emergency rules, secondary)."
+        }
+      },
+      "notice_days_before": 90,
+      "portal": {
+        "name": "Ohio Medicaid Provider Network Management (PNM) module",
+        "url": "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Providers/Enrollment%20and%20Support/Provider_Revalidation_-_FAQ_2026.pdf"
+      },
+      "documents_required": [
+        "Review/verify or update provider information, licenses and credentials",
+        "ACA disclosure information",
+        "New Medicaid provider agreement (e-signature)",
+        "Specific documents if requested",
+        "Application fee (organizational) or proof paid to Medicare/another state within 2 years"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": "$750 (2026) per application for organizational providers only; credit card; waived with proof of payment to Medicare or another state in past 2 years.",
+      "consequence_of_missing": "Terminated; reactivation effective when completed (claims gap), ineligible for retroactive enrollment.",
+      "wave_2027": "All providers revalidate within 24 months of Jul 2026 (exempt if revalidated Jun 1, 2025-Jun 1, 2026). Notice >=90 days (bulletin) / ~120 days (FAQ) before deadline.",
+      "sources": [
+        "https://content.govdelivery.com/accounts/OHMEDICAID/bulletins/4216a06",
+        "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Providers/Enrollment%20and%20Support/Provider_Revalidation_-_FAQ_2026.pdf",
+        "https://dam.assets.ohio.gov/image/upload/medicaid.ohio.gov/Home/Hospice_and_Home_Health_Moratorium_annoucement_2026.pdf",
+        "https://public-inspection.federalregister.gov/2026-23241.pdf"
+      ],
+      "confidence": "verified"
+    },
+    "MI": {
+      "name": "Michigan",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Home Help individual providers enroll/revalidate in CHAMPS (search result). No 2026 off-cycle plan found."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not found; federal default assumed."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not found; federal default assumed."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "New HHAs and DMEPOS high-risk per MDHHS bulletins (search snippet)."
+        }
+      },
+      "notice_days_before": 90,
+      "portal": {
+        "name": "CHAMPS",
+        "url": "https://www.michigan.gov/mdhhs/doing-business/providers/providers/medicaid/provider-enrollment"
+      },
+      "documents_required": [
+        "Revalidation of enrollment information in CHAMPS within 90-day window"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "Enrollment closed; provider must contact MDHHS Provider Enrollment to reopen (search snippet).",
+      "wave_2027": null,
+      "sources": [
+        "https://www.michigan.gov/documents/mdhhs/FAO_Revalidation_684218_7.pdf",
+        "https://www.michigan.gov/documents/mdhhs/Group_Revalidation_688026_7.pdf"
+      ],
+      "confidence": "unverified"
+    },
+    "SC": {
+      "name": "South Carolina",
+      "default_cycle_years": 3,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 1,
+          "risk_level": "high",
+          "notes": "Providers offering personal care services and home health agencies placed in 12-month rapid revalidation (site visits + fingerprints). Post-wave cycle: federal default assumed. From 2026-06-01 SC requires high-risk providers to revalidate annually (SCDHHS revalidation page); older bulletins/manual say 3-5 years. Confirm your type's risk tier with SCDHHS."
+        },
+        "autism_aba": {
+          "cycle_years": 1,
+          "risk_level": "high",
+          "notes": "Applied behavior analysis providers in rapid revalidation track. From 2026-06-01 SC requires high-risk providers to revalidate annually (SCDHHS revalidation page); older bulletins/manual say 3-5 years. Confirm your type's risk tier with SCDHHS."
+        },
+        "behavioral_health": {
+          "cycle_years": 1,
+          "risk_level": "high",
+          "notes": "Rehabilitative behavioral health services providers in rapid revalidation track. From 2026-06-01 SC requires high-risk providers to revalidate annually (SCDHHS revalidation page); older bulletins/manual say 3-5 years. Confirm your type's risk tier with SCDHHS."
+        },
+        "other": {
+          "cycle_years": 3,
+          "risk_level": "high",
+          "notes": "DME suppliers and licensed independent practitioners (incl. groups) in rapid track; ~76,000 total providers stratified. Non-high-risk providers revalidate every 3 years from 2026-06-01; high-risk types (DME, LIPs) annually."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "SCDHHS provider revalidation (letter with unique revalidation code)",
+        "url": "https://www.scdhhs.gov/sites/dhhs/files/(2026-08-12)%20Provider%20Reval%20Bulletin%20FINAL.pdf"
+      },
+      "documents_required": [
+        "Unique revalidation code from notification letter",
+        "Documentation review",
+        "Fingerprint-based criminal history background check (rapid track)"
+      ],
+      "site_visit": "yes",
+      "fingerprinting": "yes",
+      "application_fee": null,
+      "consequence_of_missing": "SCDHHS revalidation letters give 30 days to complete the online portion; failure results in termination from South Carolina Healthy Connections Medicaid (per SCDHHS letter seen in search excerpts).",
+      "wave_2027": "5,713 providers in rapid revalidation within 12 months of Aug 12, 2026 (through ~Aug 2027).",
+      "sources": [
+        "https://www.scdhhs.gov/sites/dhhs/files/(2026-08-12)%20Provider%20Reval%20Bulletin%20FINAL.pdf",
+        "https://www.scdhhs.gov/providers/revalidation"
+      ],
+      "confidence": "partial"
+    },
+    "MO": {
+      "name": "Missouri",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Home health (type 58) and private duty nursing (94) in Phase II off-cycle; deadline Mar 2, 2027. Adult day care (29) in Phase I (Oct 1, 2026)."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "ABA (type 73) in Phase II (Mar 2, 2027); Autism Center clinics (50-AC) in Phase I (Oct 1, 2026)."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Substance use disorder providers (86) in Phase II (Mar 2, 2027)."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "high",
+          "notes": "DME (62), non-NPI providers and CMS/MMAC-identified high-risk providers in Phase I."
+        }
+      },
+      "notice_days_before": 120,
+      "portal": {
+        "name": "eMOMED (notices by email); MMAC Provider Revalidation Unit",
+        "url": "https://mmac.mo.gov/notice-of-off-cycle-revalidation-initiative/"
+      },
+      "documents_required": [
+        "Revalidation application before deadline in notice letter",
+        "Application fee for some types ($750 for adult day care, PDN, SUD)"
+      ],
+      "site_visit": "unknown",
+      "fingerprinting": "unknown",
+      "application_fee": "$750 for adult day care, private duty nursing, SUD; 'varies' for non-NPI/high-risk; N/A for DME, autism centers, home health, ABA, hospice (per MMAC FAQ).",
+      "consequence_of_missing": "Administrative action including termination; termination stops all claim payments; reinstatement requires re-enrollment; no extensions. Applies to managed care network providers too.",
+      "wave_2027": "Phase II deadline Mar 2, 2027 (home health, PDN, ABA, hospice, SUD); notices Nov 1, 2026-Feb 1, 2027; terminations from Mar 3, 2027.",
+      "sources": [
+        "https://mmac.mo.gov/notice-of-off-cycle-revalidation-initiative/",
+        "https://dss.mo.gov/mhd/mmac-high-risk-provider-revalidation-faq"
+      ],
+      "confidence": "verified"
+    },
+    "IN": {
+      "name": "Indiana",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": null,
+          "risk_level": "high",
+          "notes": "All waiver providers (PT 32) subject to accelerated revalidation over 2 years; screened at HIGH if not previously screened at high (else moderate)."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not specifically named; federal default assumed unless enrolled as waiver/high-risk."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not specifically named; federal default assumed."
+        },
+        "other": {
+          "cycle_years": null,
+          "risk_level": "high",
+          "notes": "Providers high-risk at initial enrollment (rescreened moderate) and providers changed to high-risk (rescreened high) in accelerated plan."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "IHCP Provider Healthcare Portal",
+        "url": "https://www.in.gov/medicaid/providers/files/bulletins/BT202694.pdf"
+      },
+      "documents_required": [
+        "Revalidation through IHCP Portal per letter to mail-to address",
+        "High-level screening (fingerprints, site visit) for waiver providers not previously screened at high"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "Disenrolled from IHCP; must complete a new enrollment.",
+      "wave_2027": "Accelerated 2-year revalidation (from Jun 2026) of high-risk providers and all waiver (PT 32) providers.",
+      "sources": [
+        "https://www.in.gov/medicaid/providers/files/bulletins/BT202694.pdf"
+      ],
+      "confidence": "verified"
+    },
+    "WA": {
+      "name": "Washington",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "DSHS-contracted providers revalidate at contract renewal; must do off-cycle if not recontracted Jun 2025-Jun 2026 and not due Jun 2026-Jun 2028."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "All HCA providers off-cycle by Jun 5, 2028 unless exempt by timing."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "All HCA providers off-cycle by Jun 5, 2028 unless exempt by timing."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Servicing-only providers with no claims in 24 months being deactivated."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "ProviderOne",
+        "url": "https://www.hca.wa.gov/assets/billers-and-providers/off-cycle-provider-revalidation-faq.pdf"
+      },
+      "documents_required": [
+        "Standard HCA revalidation in ProviderOne after notice",
+        "Background checks and unannounced site visits depending on risk level"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "30 days from notice, then deactivation notice with 90 more days; HCA terminates enrollment if not completed. Payment continues during process.",
+      "wave_2027": "Off-cycle revalidation of Apple Health providers through Jun 5, 2028.",
+      "sources": [
+        "https://content.govdelivery.com/accounts/WAHCA/bulletins/4262651",
+        "https://www.hca.wa.gov/assets/billers-and-providers/off-cycle-provider-revalidation-faq.pdf"
+      ],
+      "confidence": "verified"
+    },
+    "NC": {
+      "name": "North Carolina",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not named; atypical (no-NPI) high-risk providers included in off-cycle reverification."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not named."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not named."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "high",
+          "notes": "High-risk NPI and atypical providers not reverified in 12 months or due within 12 months; risk bump-ups trigger site visit + fingerprinting and off-cycle revalidation 2 years later."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "NCTracks",
+        "url": "https://medicaid.ncdhhs.gov/blog/2026/07/16/cycle-provider-reverification-taking-place-fall-certain-providers"
+      },
+      "documents_required": [
+        "Reverification application in NCTracks by notice deadline",
+        "Fingerprinting and PCG site visit if bumped to high risk"
+      ],
+      "site_visit": "risk-based",
+      "fingerprinting": "risk-based",
+      "application_fee": null,
+      "consequence_of_missing": "Missing high-risk screening due dates results in termination from all NCDHHS programs.",
+      "wave_2027": "Off-cycle reverification of high-risk NPI and atypical providers; notices expected late Sep 2026.",
+      "sources": [
+        "https://medicaid.ncdhhs.gov/blog/2026/07/16/cycle-provider-reverification-taking-place-fall-certain-providers",
+        "https://medicaid.ncdhhs.gov/blog/2026/08/11/provider-categorical-risk-level-adjustment"
+      ],
+      "confidence": "partial"
+    },
+    "ME": {
+      "name": "Maine",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "high",
+          "notes": "Personal Care Agencies and Home Health Agencies in cohorts 1-2 (window opened Aug 17, 2026; termination Nov 17, 2026 if not filed). Search-snippet only."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not found."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Not found."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "high",
+          "notes": "Hospice, assisted living services, individual high-risk and no-NPI providers in cohorts 1-2; cohorts 3-5 get 60/30-day notices."
+        }
+      },
+      "notice_days_before": 60,
+      "portal": {
+        "name": "MaineCare provider enrollment (MIHMS)",
+        "url": "https://www.maine.gov/dhhs/oms/providers/provider-enrollment-revalidation/off-cycle-revalidation-plan"
+      },
+      "documents_required": [
+        "Revalidation case submitted by cohort deadline"
+      ],
+      "site_visit": "unknown",
+      "fingerprinting": "unknown",
+      "application_fee": null,
+      "consequence_of_missing": "Claims pended after interim deadline; enrollment terminated after final deadline (cohorts 1-2: Nov 17, 2026).",
+      "wave_2027": "Cohorts 3-5 of 2026-2028 off-cycle plan continue (60/30-day notices).",
+      "sources": [
+        "https://www.maine.gov/dhhs/oms/providers/provider-enrollment-revalidation/off-cycle-revalidation-plan",
+        "https://www.maine.gov/dhhs/oms/providers/provider-bulletins/federally-required-mainecare-cycle-provider-revalidation-plan-october-2026-update-2026-10"
+      ],
+      "confidence": "unverified"
+    },
+    "GA": {
+      "name": "Georgia",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Federal default assumed."
+        },
+        "autism_aba": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Federal default assumed."
+        },
+        "behavioral_health": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Federal default assumed."
+        },
+        "other": {
+          "cycle_years": 5,
+          "risk_level": "unknown",
+          "notes": "Past-due providers suspended from Jul 1, 2026."
+        }
+      },
+      "notice_days_before": null,
+      "portal": {
+        "name": "GAMMIS",
+        "url": "https://www.mmis.georgia.gov"
+      },
+      "documents_required": [
+        "Revalidation of enrollment information in GAMMIS"
+      ],
+      "site_visit": "unknown",
+      "fingerprinting": "unknown",
+      "application_fee": null,
+      "consequence_of_missing": "Payment suspension (no payment for DOS on/after Jul 1, 2026, FFS and CMOs); termination if not revalidated within 30 days of suspension letter; reinstatement effective submission date, not retroactive.",
+      "wave_2027": null,
+      "sources": [
+        "https://dch.georgia.gov/node/35536"
+      ],
+      "confidence": "partial"
+    }
+  }
+}
