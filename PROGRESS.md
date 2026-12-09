@@ -8,7 +8,7 @@ Running log. Updated after every part so work can resume if interrupted.
 |---|---|---|
 | 1. State revalidation map | research/revalidation-by-state.md (+ revalidation-data.json for Part 7) | in progress |
 | 2. Validate weak evidence | research/validation.md | in progress |
-| 3. Pricing | research/pricing.md | in progress |
+| 3. Pricing | research/pricing.md | done |
 | 4. Pain quotes | research/pain-quotes.md | in progress |
 | 5. HIPAA checklist | research/hipaa-checklist.md | in progress |
 | 6. Underpayment audit prototype | prototypes/underpayment-audit/ | done: 33 tests pass; finds all 46 planted underpayments ($1,078.00) in both 835 and CSV |
@@ -29,3 +29,4 @@ Running log. Updated after every part so work can resume if interrupted.
 - 2026-12-09: Created folder structure and this log. Launched research for Parts 1–5.
 - 2026-12-09: Cloned jigm3/health-backoffice-research; project now lives in the repo. Pushing after each part.
 - 2026-12-09: Part 6 done. Stdlib-only Python package; 835 + CSV parsers, effective-dated rate sheet, lesser-of-billed rule, denials kept separate from underpayments. Synthetic data generator with an answer key. Limitations listed in its README (flat rates only, no PLB/claim-level CAS, payer matched by name).
+- 2026-12-09: Part 3 done. Two key facts cross-checked: $776 CY2027 enrollment fee; traditional MIPS ends after the CY2030 performance year. Blocked sites: Capterra, Software Advice, GetApp, two vendor sites. Little public pricing exists for Medicaid-pending (nursing home side) or site invoicing.
