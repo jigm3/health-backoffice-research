@@ -11,7 +11,7 @@ Running log. Updated after every part so work can resume if interrupted.
 | 3. Pricing | research/pricing.md | in progress |
 | 4. Pain quotes | research/pain-quotes.md | in progress |
 | 5. HIPAA checklist | research/hipaa-checklist.md | in progress |
-| 6. Underpayment audit prototype | prototypes/underpayment-audit/ | in progress |
+| 6. Underpayment audit prototype | prototypes/underpayment-audit/ | done: 33 tests pass; finds all 46 planted underpayments ($1,078.00) in both 835 and CSV |
 | 7. Revalidation tracker prototype | prototypes/revalidation-tracker/ | waiting on Part 1 data |
 | Summary | SUMMARY.md | not started |
 
@@ -28,3 +28,4 @@ Running log. Updated after every part so work can resume if interrupted.
 
 - 2026-12-09: Created folder structure and this log. Launched research for Parts 1–5.
 - 2026-12-09: Cloned jigm3/health-backoffice-research; project now lives in the repo. Pushing after each part.
+- 2026-12-09: Part 6 done. Stdlib-only Python package; 835 + CSV parsers, effective-dated rate sheet, lesser-of-billed rule, denials kept separate from underpayments. Synthetic data generator with an answer key. Limitations listed in its README (flat rates only, no PLB/claim-level CAS, payer matched by name).

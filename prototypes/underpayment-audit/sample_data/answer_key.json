@@ -1,0 +1,11 @@
+{
+  "note": "Underpayments deliberately planted by generate_sample_data.py (shortfall > $0.50 tolerance).",
+  "underpaid_lines": 46,
+  "total_shortfall": "1078.00",
+  "by_payer": {
+    "Acme Health Plan": "195.67",
+    "Bluebird Mutual": "845.99",
+    "Cedar Valley Health": "36.34"
+  },
+  "denied_lines": 8
+}
