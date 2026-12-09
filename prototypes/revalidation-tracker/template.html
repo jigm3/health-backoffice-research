@@ -41,6 +41,7 @@
   li { margin: 2px 0; }
   .sources a { word-break: break-all; }
   .callout { border-left: 4px solid var(--accent); padding: 8px 12px; background: #eef3fb; border-radius: 4px; margin-top: 12px; }
+  .callout.wave { border-left-color: #d97706; background: var(--warn-bg); }
   .empty { color: var(--muted); }
   footer { font-size: 13px; color: var(--muted); margin-top: 28px; }
   [hidden] { display: none !important; }
@@ -198,7 +199,7 @@ function render(code, type, lastStr) {
       <div class="kv"><div class="k">Where to file</div><div class="v">${st.portal && st.portal.name ? link(st.portal.url, st.portal.name) : "Not found"}</div></div>
     </div>
     ${pt.notes ? `<div class="callout">${esc(pt.notes)}</div>` : ""}
-    ${st.wave_2027 ? `<h3>2026–2027 activity</h3><p>${esc(st.wave_2027)}</p>` : ""}
+    ${st.wave_2027 ? `<div class="callout wave"><strong>Off-cycle revalidation in ${esc(st.name)} (2026–2027): this can set a deadline earlier than the estimate above.</strong><br>${esc(st.wave_2027)}</div>` : ""}
     <h3>Documents usually required</h3>
     <ul>${docs}</ul>
     <h3>If you miss it</h3>

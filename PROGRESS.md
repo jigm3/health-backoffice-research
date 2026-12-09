@@ -12,7 +12,7 @@ Running log. Updated after every part so work can resume if interrupted.
 | 4. Pain quotes | research/pain-quotes.md | done (Reddit fully blocked) |
 | 5. HIPAA checklist | research/hipaa-checklist.md | done |
 | 6. Underpayment audit prototype | prototypes/underpayment-audit/ | done: 33 tests pass; finds all 46 planted underpayments ($1,078.00) in both 835 and CSV |
-| 7. Revalidation tracker prototype | prototypes/revalidation-tracker/ | waiting on Part 1 data |
+| 7. Revalidation tracker prototype | prototypes/revalidation-tracker/ | done: index.html built from Part 1 JSON; browser tests pass (17 states x 4 types) |
 | Summary | SUMMARY.md | not started |
 
 ## Assumptions / judgment calls
@@ -34,3 +34,4 @@ Running log. Updated after every part so work can resume if interrupted.
 - 2026-12-09: Part 2 done. Evidence ranking: 1 > 3 > 2 > 5 > 4. Cross-checked the CMS 2026-04-23 off-cycle revalidation letters and Minnesota's 61% disenrollment outcome. The web-search quota ran out near the end, so a few vendor checks are listed as open.
 - 2026-12-09: Part 4 done. 88 verbatim quotes, each checked as an exact string against the downloaded page text. Reddit returned 403 on every request and search excluded the domain, so there are no Reddit quotes. regulations.gov was rate-limited, G2 and allnurses were blocked. Loudness ranking: revalidation ≈ underpayment > Medicaid-pending > research sites > MIPS. Caveat: revalidation pain is mostly news coverage of Minnesota.
 - 2026-12-09: Part 1 done. Covers the 10 priority states plus SC, MO, IN, WA, NC, ME and GA. Top 3 to launch: NY, OH, SC. Cross-checks: NY confirmed. The SC cycle was **corrected** from 5 years to 1 year for high-risk and 3 years for others (SCDHHS rule effective 2026-06-01). Not researched because the search quota ran out: MA, AZ, TN, AL, LA, VA, CO.
+- 2026-12-09: Part 7 done. A single offline HTML page built from research/revalidation-data.json by build.py. It has a disclaimer at the top and next to each result, synthetic example buttons, a .ics reminder download, and an off-cycle wave warning (a wave can make the deadline earlier than the cycle estimate). Playwright tests cover the date maths, the fallbacks and HTML escaping.

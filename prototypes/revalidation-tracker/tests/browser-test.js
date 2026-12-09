@@ -35,6 +35,7 @@ async function run(page, state, type, date) {
   let t = await run(page, 'AA', 'home_care', '2025-03-15');            // 3-year override
   assert.match(t, /March 15, 2028/); assert.match(t, /provider-type rule/);
   assert.match(t, /December 16, 2027 \(90 days before\)/);              // notice date
+  assert.match(t, /earlier than the estimate/); assert.match(t, /Fixture wave/);
   t = await run(page, 'AA', 'autism_aba', '2024-02-29');               // default 5y, leap day
   assert.match(t, /February 28, 2029/); assert.match(t, /state default/);
   t = await run(page, 'BB', 'other', '2024-06-01');                    // federal fallback

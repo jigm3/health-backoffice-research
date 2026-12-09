@@ -6,7 +6,7 @@ enrollment/revalidation date**. It shows:
 - estimated next revalidation deadline and days left
 - when to expect the state's notice, and a suggested prep start date (6 months out)
 - screening risk level, site visit and fingerprint requirements, application fee, portal
-- documents usually required, the consequence of missing it, and any 2026–2027 activity
+- documents usually required, the consequence of missing it, and a highlighted warning when the state is running a 2026–2027 off-cycle wave (which can set an earlier deadline than the estimate)
 - the sources behind each state's data
 - a calendar file (.ics) with reminders for prep start, expected notice and deadline
 
