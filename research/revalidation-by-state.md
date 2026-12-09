@@ -464,7 +464,7 @@ Cycle = the standing rule. "Wave" = the announced 2026–2028 off-cycle activity
 - **SCDHHS explicitly put ABA providers, personal care providers and rehabilitative behavioral health providers into a 12-month rapid revalidation** (Aug 2026 to about Aug 2027), with site visits **and** fingerprinting for all 5,713 rapid-track providers (Verified).
 - That is a bounded, named market of high-pain events, accessible for a 2-person team and good for learning and case studies.
 - **Risks.**
-  - A small state; the ongoing cycle after the wave is unknown (federal 5-year default assumed).
+  - A small state. *(Coordinator correction: the ongoing cycle is now known. From 2026-06-01 SCDHHS requires high-risk providers to revalidate **annually** and others every 3 years. That makes SC a recurring market, not a one-off wave, and strengthens its #3 ranking. See the SC section.)*
   - The consequence of missing is not stated in the bulletin.
   - Many of the 5,713 are LIPs and DME, not our segments.
 

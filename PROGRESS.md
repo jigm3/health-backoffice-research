@@ -13,7 +13,7 @@ Running log. Updated after every part so work can resume if interrupted.
 | 5. HIPAA checklist | research/hipaa-checklist.md | done |
 | 6. Underpayment audit prototype | prototypes/underpayment-audit/ | done: 33 tests pass; finds all 46 planted underpayments ($1,078.00) in both 835 and CSV |
 | 7. Revalidation tracker prototype | prototypes/revalidation-tracker/ | done: index.html built from Part 1 JSON; browser tests pass (17 states x 4 types) |
-| Summary | SUMMARY.md | not started |
+| Summary | SUMMARY.md | done |
 
 ## Assumptions / judgment calls
 
@@ -35,3 +35,11 @@ Running log. Updated after every part so work can resume if interrupted.
 - 2026-12-09: Part 4 done. 88 verbatim quotes, each checked as an exact string against the downloaded page text. Reddit returned 403 on every request and search excluded the domain, so there are no Reddit quotes. regulations.gov was rate-limited, G2 and allnurses were blocked. Loudness ranking: revalidation ≈ underpayment > Medicaid-pending > research sites > MIPS. Caveat: revalidation pain is mostly news coverage of Minnesota.
 - 2026-12-09: Part 1 done. Covers the 10 priority states plus SC, MO, IN, WA, NC, ME and GA. Top 3 to launch: NY, OH, SC. Cross-checks: NY confirmed. The SC cycle was **corrected** from 5 years to 1 year for high-risk and 3 years for others (SCDHHS rule effective 2026-06-01). Not researched because the search quota ran out: MA, AZ, TN, AL, LA, VA, CO.
 - 2026-12-09: Part 7 done. A single offline HTML page built from research/revalidation-data.json by build.py. It has a disclaimer at the top and next to each result, synthetic example buttons, a .ics reminder download, and an off-cycle wave warning (a wave can make the deadline earlier than the cycle estimate). Playwright tests cover the date maths, the fallbacks and HTML escaping.
+- 2026-12-09: SUMMARY.md written. Recommendation: lead with Medicaid revalidation (NY, SC, MO quick early test); underpayment recovery as a second product; drop MIPS.
+
+## What's next (if resuming)
+1. Fill the Part 1 gaps: MA, AZ, TN, AL, LA, VA, CO; TX high-risk types; NJ notice timing; the NY "exceptions" wording; confirm the SC annual cycle on the full page.
+2. Count target agencies per state (NPPES taxonomy counts or state rosters) to replace judgment-based density.
+3. Check whether Medallion and Assured serve home care or ABA agencies, and their pricing.
+4. Customer interviews (NY/SC/MO agency owners) to test the pricing hypothesis.
+5. Underpayment prototype: payer IDs, PLB/claim-level CAS, %-of-Medicare contract terms.
