@@ -1,0 +1,30 @@
+# PROGRESS — AI-native healthcare back-office research
+
+Running log. Updated after every part so work can resume if interrupted.
+
+## Status
+
+| Part | Output | Status |
+|---|---|---|
+| 1. State revalidation map | research/revalidation-by-state.md (+ revalidation-data.json for Part 7) | in progress |
+| 2. Validate weak evidence | research/validation.md | in progress |
+| 3. Pricing | research/pricing.md | in progress |
+| 4. Pain quotes | research/pain-quotes.md | in progress |
+| 5. HIPAA checklist | research/hipaa-checklist.md | in progress |
+| 6. Underpayment audit prototype | prototypes/underpayment-audit/ | in progress |
+| 7. Revalidation tracker prototype | prototypes/revalidation-tracker/ | waiting on Part 1 data |
+| Summary | SUMMARY.md | not started |
+
+## Assumptions / judgment calls
+
+- Project root = the repo `jigm3/health-backoffice-research` (cloned at `/home/user/health-backoffice-research`; `/home/user/ai-backoffice-startup` is a symlink to it).
+- Git: work is committed and pushed after each part to branch `claude/backoffice-research` (not `main`), so `main` stays untouched until you merge.
+- "Today" is 2026-12-09, so "2027 waves" means announcements visible as of Dec 2026.
+- Parts 1–5 are researched in parallel by separate research agents; Parts 6–7 are built directly.
+- Part 1 also emits a machine-readable `research/revalidation-data.json` so the Part 7 tracker uses exactly the same data.
+- Prototype data is 100% synthetic (fake NPIs, fake patients, fake payers). No real PHI anywhere.
+
+## Log
+
+- 2026-12-09: Created folder structure and this log. Launched research for Parts 1–5.
+- 2026-12-09: Cloned jigm3/health-backoffice-research; project now lives in the repo. Pushing after each part.
