@@ -1,0 +1,37 @@
+{
+  "generated": "2026-12-09",
+  "disclaimer": "TEST FIXTURE - invented values, not real state rules.",
+  "federal_default": {"cycle_years": 5, "source": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-455/subpart-E/section-455.414"},
+  "states": {
+    "AA": {
+      "name": "Testland",
+      "default_cycle_years": 5,
+      "provider_types": {
+        "home_care": {"cycle_years": 3, "risk_level": "high", "notes": "Fixture: home care on a 3-year cycle."},
+        "autism_aba": {"cycle_years": null, "risk_level": "moderate", "notes": null},
+        "behavioral_health": {"cycle_years": null, "risk_level": "unknown", "notes": null},
+        "other": {"cycle_years": null, "risk_level": "limited", "notes": null}
+      },
+      "notice_days_before": 90,
+      "portal": {"name": "Fixture Portal", "url": "https://example.org/portal"},
+      "documents_required": ["Fixture license", "<img src=x onerror=alert(1)>"],
+      "site_visit": "risk-based",
+      "fingerprinting": "yes",
+      "application_fee": "$1 (fixture)",
+      "consequence_of_missing": "Fixture: disenrollment.",
+      "wave_2027": null,
+      "sources": ["https://example.org/source", "javascript:alert(1)"],
+      "confidence": "verified"
+    },
+    "BB": {
+      "name": "Nullstate",
+      "default_cycle_years": null,
+      "provider_types": {"home_care": {}, "autism_aba": {}, "behavioral_health": {}, "other": {}},
+      "notice_days_before": null,
+      "portal": null,
+      "documents_required": [],
+      "site_visit": null, "fingerprinting": null, "application_fee": null,
+      "consequence_of_missing": null, "wave_2027": null, "sources": [], "confidence": "unverified"
+    }
+  }
+}

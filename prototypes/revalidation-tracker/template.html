@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medicaid Revalidation Deadline Estimator</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #fff; --ink: #1d2433; --muted: #5b6475; --line: #dde1e8;
+    --accent: #1f5fbf; --ok: #166534; --ok-bg: #dcfce7; --warn: #92400e; --warn-bg: #fef3c7;
+    --bad: #991b1b; --bad-bg: #fee2e2;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 900px; margin: 0 auto; padding: 28px 20px 64px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  h3 { font-size: 15px; margin: 18px 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 18px; }
+  .disclaimer { background: var(--warn-bg); border: 1px solid #e9cf7d; border-radius: 8px; padding: 12px 14px; font-size: 14px; margin-bottom: 20px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin-bottom: 18px; }
+  form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; align-items: end; }
+  label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 4px; }
+  select, input { width: 100%; padding: 9px 10px; border: 1px solid #c5cbd6; border-radius: 6px; font: inherit; background: #fff; }
+  button { padding: 9px 14px; border-radius: 6px; border: 1px solid var(--accent); background: var(--accent); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  button.secondary { background: #fff; color: var(--accent); }
+  button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #93b4ea; outline-offset: 1px; }
+  .examples { margin-top: 12px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .examples button { padding: 4px 10px; font-size: 13px; font-weight: 500; }
+  .result-head { display: flex; flex-wrap: wrap; gap: 18px; align-items: baseline; justify-content: space-between; }
+  .big { font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+  .ok { background: var(--ok-bg); color: var(--ok); }
+  .warn { background: var(--warn-bg); color: var(--warn); }
+  .bad { background: var(--bad-bg); color: var(--bad); }
+  .muted { color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 20px; margin-top: 14px; }
+  .kv .k { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .03em; }
+  .kv .v { font-weight: 500; }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  li { margin: 2px 0; }
+  .sources a { word-break: break-all; }
+  .callout { border-left: 4px solid var(--accent); padding: 8px 12px; background: #eef3fb; border-radius: 4px; margin-top: 12px; }
+  .empty { color: var(--muted); }
+  footer { font-size: 13px; color: var(--muted); margin-top: 28px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Medicaid Revalidation Deadline Estimator</h1>
+  <p class="sub">For small home care, autism/ABA and behavioral health providers. Enter your state, provider type and the date of your last enrollment or revalidation.</p>
+
+  <div class="disclaimer" role="note">
+    <strong>Estimate only. This is not legal advice.</strong>
+    Your real deadline is the date in your state Medicaid agency's revalidation notice or provider portal, and states can move it earlier.
+    The rules here come from public sources as of <span id="data-date"></span> and may be out of date or incomplete.
+    Check with your state Medicaid agency before relying on this. Don't enter any patient information here: nothing you type leaves your browser.
+  </div>
+
+  <section class="panel" aria-labelledby="form-title">
+    <h2 id="form-title">Your details</h2>
+    <form id="f" novalidate>
+      <div>
+        <label for="state">State</label>
+        <select id="state" required></select>
+      </div>
+      <div>
+        <label for="ptype">Provider type</label>
+        <select id="ptype" required>
+          <option value="home_care">Home care / personal care / home health</option>
+          <option value="autism_aba">Autism / ABA services</option>
+          <option value="behavioral_health">Behavioral / mental health</option>
+          <option value="other">Other provider type</option>
+        </select>
+      </div>
+      <div>
+        <label for="last">Last enrollment or revalidation date</label>
+        <input id="last" type="date" required>
+      </div>
+      <div>
+        <button type="submit">Estimate my deadline</button>
+      </div>
+    </form>
+    <div class="examples" id="examples">Synthetic examples:
+      <span id="example-buttons"></span>
+    </div>
+  </section>
+
+  <section class="panel" id="result" hidden aria-live="polite"></section>
+
+  <footer>
+    Prototype. Data: <code>research/revalidation-data.json</code> (built into this page by <code>build.py</code>).
+    Federal baseline: states must revalidate every Medicaid provider at least every 5 years (42 CFR 455.414).
+  </footer>
+</main>
+
+<script id="reval-data" type="application/json">/*__DATA__*/</script>
+<script>
+"use strict";
+const DATA = JSON.parse(document.getElementById("reval-data").textContent);
+const TYPE_LABEL = {
+  home_care: "Home care / personal care / home health",
+  autism_aba: "Autism / ABA services",
+  behavioral_health: "Behavioral / mental health",
+  other: "Other provider type",
+};
+// Synthetic examples only: invented agencies, no real providers.
+const EXAMPLES = [
+  { label: "Home care agency, PA, revalidated 2022-03-15", state: "PA", type: "home_care", date: "2022-03-15" },
+  { label: "ABA clinic, MN, enrolled 2021-01-10", state: "MN", type: "autism_aba", date: "2021-01-10" },
+  { label: "Behavioral health, NY, revalidated 2023-07-01", state: "NY", type: "behavioral_health", date: "2023-07-01" },
+  { label: "Home health, TX, enrolled 2021-06-30", state: "TX", type: "home_care", date: "2021-06-30" },
+];
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : null;
+const link = (u, text) => safeUrl(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(text || u)}</a>` : esc(text || u || "");
+
+function parseISO(s) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || "");
+  if (!m) return null;
+  const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+  return d.getUTCMonth() === +m[2] - 1 ? d : null;
+}
+function addYears(d, years) {
+  // Whole years: add to the calendar year; fractional: add months. Feb 29 -> Feb 28.
+  const whole = Math.floor(years), months = Math.round((years - whole) * 12);
+  const y = d.getUTCFullYear() + whole, mo = d.getUTCMonth() + months, day = d.getUTCDate();
+  const lastDay = new Date(Date.UTC(y, mo + 1, 0)).getUTCDate();
+  return new Date(Date.UTC(y, mo, Math.min(day, lastDay)));
+}
+const addDays = (d, n) => new Date(d.getTime() + n * 86400000);
+const fmt = (d) => d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const iso = (d) => d.toISOString().slice(0, 10);
+function todayUTC() { const n = new Date(); return new Date(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())); }
+
+function estimate(code, type, lastDate) {
+  const st = DATA.states[code];
+  const pt = (st.provider_types || {})[type] || {};
+  const cycle = pt.cycle_years ?? st.default_cycle_years ?? DATA.federal_default.cycle_years;
+  const cycleSource = pt.cycle_years != null ? "provider-type rule" : st.default_cycle_years != null ? "state default" : "federal maximum";
+  const deadline = addYears(lastDate, cycle);
+  const noticeDays = st.notice_days_before;
+  const notice = noticeDays ? addDays(deadline, -noticeDays) : null;
+  const prepStart = addDays(deadline, -180);
+  const daysLeft = Math.round((deadline - todayUTC()) / 86400000);
+  return { st, pt, cycle, cycleSource, deadline, notice, noticeDays, prepStart, daysLeft };
+}
+
+function statusBadge(daysLeft) {
+  if (daysLeft < 0) return `<span class="badge bad">Estimated deadline passed ${-daysLeft} days ago</span>`;
+  if (daysLeft <= 180) return `<span class="badge warn">${daysLeft} days left: start now</span>`;
+  return `<span class="badge ok">${daysLeft} days left</span>`;
+}
+const yn = (v) => ({ yes: "Yes", no: "No", "risk-based": "Depends on risk level", unknown: "Not found in public sources" }[v] || (v ? esc(v) : "Not found in public sources"));
+const confLabel = { verified: "Verified from official sources", partial: "Partly verified", unverified: "Unverified" };
+
+function render(code, type, lastStr) {
+  const out = $("result");
+  const lastDate = parseISO(lastStr);
+  if (!code || !DATA.states[code] || !lastDate) {
+    out.hidden = false;
+    out.innerHTML = `<p class="empty">Pick a state, a provider type and a valid date.</p>`;
+    return;
+  }
+  if (lastDate > todayUTC()) {
+    out.hidden = false;
+    out.innerHTML = `<p class="empty">The last enrollment/revalidation date is in the future. Please check it.</p>`;
+    return;
+  }
+  const e = estimate(code, type, lastDate);
+  const st = e.st, pt = e.pt;
+  const docs = (st.documents_required || []).map((d) => `<li>${esc(d)}</li>`).join("") || `<li class="muted">No state-specific list found; expect license, ownership disclosure, NPI/taxonomy, W-9 and insurance documents.</li>`;
+  const sources = (st.sources || []).map((u) => `<li>${link(u)}</li>`).join("") || `<li class="muted">None recorded.</li>`;
+  const passed = e.daysLeft < 0;
+  const ics = buildICS(st.name, TYPE_LABEL[type], e);
+
+  out.hidden = false;
+  out.innerHTML = `
+    <div class="result-head">
+      <div>
+        <div class="muted">Estimated next revalidation deadline, ${esc(st.name)}, ${esc(TYPE_LABEL[type])}</div>
+        <div class="big">${fmt(e.deadline)}</div>
+      </div>
+      <div>${statusBadge(e.daysLeft)}</div>
+    </div>
+    ${passed ? `<div class="callout"><strong>If you haven't revalidated since ${fmt(lastDate)}, contact your state Medicaid provider enrollment office now.</strong> ${esc(st.consequence_of_missing || "Missing revalidation can lead to disenrollment and stopped payments.")}</div>` : ""}
+    <div class="grid">
+      <div class="kv"><div class="k">Cycle used</div><div class="v">Every ${e.cycle} year${e.cycle === 1 ? "" : "s"} (${e.cycleSource})</div></div>
+      <div class="kv"><div class="k">Expect a state notice around</div><div class="v">${e.notice ? `${fmt(e.notice)} (${e.noticeDays} days before)` : "Notice timing not published"}</div></div>
+      <div class="kv"><div class="k">Suggested prep start</div><div class="v">${fmt(e.prepStart)} (6 months before)</div></div>
+      <div class="kv"><div class="k">Risk level (screening)</div><div class="v">${esc(pt.risk_level && pt.risk_level !== "unknown" ? pt.risk_level[0].toUpperCase() + pt.risk_level.slice(1) : "Not found")}</div></div>
+      <div class="kv"><div class="k">Site visit</div><div class="v">${yn(st.site_visit)}</div></div>
+      <div class="kv"><div class="k">Fingerprint background check</div><div class="v">${yn(st.fingerprinting)}</div></div>
+      <div class="kv"><div class="k">Application fee</div><div class="v">${esc(st.application_fee || "Not found")}</div></div>
+      <div class="kv"><div class="k">Where to file</div><div class="v">${st.portal && st.portal.name ? link(st.portal.url, st.portal.name) : "Not found"}</div></div>
+    </div>
+    ${pt.notes ? `<div class="callout">${esc(pt.notes)}</div>` : ""}
+    ${st.wave_2027 ? `<h3>2026–2027 activity</h3><p>${esc(st.wave_2027)}</p>` : ""}
+    <h3>Documents usually required</h3>
+    <ul>${docs}</ul>
+    <h3>If you miss it</h3>
+    <p>${esc(st.consequence_of_missing || "Not found in public sources.")}</p>
+    <p><button type="button" class="secondary" id="ics">Add reminders to my calendar (.ics)</button>
+       <span class="muted">Prep start, expected notice and deadline.</span></p>
+    <h3>Sources <span class="muted" style="font-weight:400">(${esc(confLabel[st.confidence] || "Unverified")})</span></h3>
+    <ul class="sources">${sources}</ul>
+    <p class="muted">Estimate = last date + cycle. Many states assign the actual due date in a letter or portal message; that date wins.</p>`;
+  $("ics").addEventListener("click", () => download(`revalidation-${code}-${iso(e.deadline)}.ics`, ics));
+}
+
+function buildICS(stateName, typeLabel, e) {
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const ev = (d, title, i) => [
+    "BEGIN:VEVENT", `UID:reval-${iso(d)}-${i}@estimate.local`, `DTSTAMP:${stamp}`,
+    `DTSTART;VALUE=DATE:${iso(d).replace(/-/g, "")}`, `SUMMARY:${title}`,
+    `DESCRIPTION:Estimated ${stateName} Medicaid revalidation (${typeLabel}). Estimate only - confirm with your state.`,
+    "END:VEVENT"].join("\r\n");
+  const events = [ev(e.prepStart, "Start Medicaid revalidation prep", 1)];
+  if (e.notice) events.push(ev(e.notice, "Expect Medicaid revalidation notice", 2));
+  events.push(ev(e.deadline, "Estimated Medicaid revalidation deadline", 3));
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//revalidation-estimator//EN", ...events, "END:VCALENDAR"].join("\r\n");
+}
+function download(name, text) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type: "text/calendar" }));
+  a.download = name; document.body.appendChild(a); a.click(); a.remove();
+}
+
+function init() {
+  $("data-date").textContent = DATA.generated || "unknown date";
+  const codes = Object.keys(DATA.states).sort((a, b) => DATA.states[a].name.localeCompare(DATA.states[b].name));
+  $("state").innerHTML = `<option value="">Choose a state…</option>` + codes.map((c) => `<option value="${esc(c)}">${esc(DATA.states[c].name)}</option>`).join("");
+  $("f").addEventListener("submit", (ev) => { ev.preventDefault(); render($("state").value, $("ptype").value, $("last").value); });
+  const box = $("example-buttons");
+  const usable = EXAMPLES.filter((x) => DATA.states[x.state]);
+  $("examples").hidden = usable.length === 0;
+  usable.forEach((x) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "secondary"; b.textContent = x.label;
+    b.addEventListener("click", () => { $("state").value = x.state; $("ptype").value = x.type; $("last").value = x.date; render(x.state, x.type, x.date); });
+    box.appendChild(b);
+  });
+}
+init();
+</script>
+</body>
+</html>
