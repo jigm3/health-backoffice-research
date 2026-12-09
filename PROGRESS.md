@@ -9,7 +9,7 @@ Running log. Updated after every part so work can resume if interrupted.
 | 1. State revalidation map | research/revalidation-by-state.md (+ revalidation-data.json for Part 7) | in progress |
 | 2. Validate weak evidence | research/validation.md | done |
 | 3. Pricing | research/pricing.md | done |
-| 4. Pain quotes | research/pain-quotes.md | in progress |
+| 4. Pain quotes | research/pain-quotes.md | done (Reddit fully blocked) |
 | 5. HIPAA checklist | research/hipaa-checklist.md | done |
 | 6. Underpayment audit prototype | prototypes/underpayment-audit/ | done: 33 tests pass; finds all 46 planted underpayments ($1,078.00) in both 835 and CSV |
 | 7. Revalidation tracker prototype | prototypes/revalidation-tracker/ | waiting on Part 1 data |
@@ -32,3 +32,4 @@ Running log. Updated after every part so work can resume if interrupted.
 - 2026-12-09: Part 3 done. Two key facts cross-checked: $776 CY2027 enrollment fee; traditional MIPS ends after the CY2030 performance year. Blocked sites: Capterra, Software Advice, GetApp, two vendor sites. Little public pricing exists for Medicaid-pending (nursing home side) or site invoicing.
 - 2026-12-09: Part 5 done. The Security Rule update is still only proposed (target 07/2027). The Privacy Rule final rule (published 2026-11-19) is cross-checked; sources give its effective date as 2027-01-18 or 01-19, so the 1-day discrepancy is flagged. hhs.gov blocked automated fetches, so some HHS text comes from search snippets.
 - 2026-12-09: Part 2 done. Evidence ranking: 1 > 3 > 2 > 5 > 4. Cross-checked the CMS 2026-04-23 off-cycle revalidation letters and Minnesota's 61% disenrollment outcome. The web-search quota ran out near the end, so a few vendor checks are listed as open.
+- 2026-12-09: Part 4 done. 88 verbatim quotes, each checked as an exact string against the downloaded page text. Reddit returned 403 on every request and search excluded the domain, so there are no Reddit quotes. regulations.gov was rate-limited, G2 and allnurses were blocked. Loudness ranking: revalidation ≈ underpayment > Medicaid-pending > research sites > MIPS. Caveat: revalidation pain is mostly news coverage of Minnesota.
